@@ -1,0 +1,32 @@
+PYTHON VIRTUAL ENVIRONMENT SETUP
+
+Open Windows PowerShell in the python_learning folder. Run each indented
+command when you reach that step.
+
+1. Check that Python is available.
+
+   python --version
+
+2. Create a virtual environment named agent_env.
+
+   python -m venv agent_env
+
+   If you already have a working agent_env in this folder, go to step 3.
+   If you move the project to another computer, create the environment there.
+
+3. Activate the environment. The prompt should show (agent_env).
+
+   .\agent_env\Scripts\Activate.ps1
+
+4. Run the Lecture 1 practice script. When asked for marks, enter a whole
+   number such as 85. The script needs no extra packages.
+
+   python day_01_python_basics.py
+
+5. Leave the environment when you're done.
+
+   deactivate
+
+If PowerShell blocks activation, use the environment's Python directly.
+
+   .\agent_env\Scripts\python.exe day_01_python_basics.py

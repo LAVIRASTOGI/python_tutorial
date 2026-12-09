@@ -1,0 +1,130 @@
+LECTURE 1 - PYTHON BASICS
+
+Run the practice file
+---------------------
+Open PowerShell in the python_learning folder. For virtual environment
+commands, see setup_agent_env.txt. Run the practice file with this command.
+
+    python day_01_python_basics.py
+
+When the script displays Enter marks:, type a whole number such as 85
+and press Enter. The grade for 85 is B.
+
+Variables, dictionaries, and arithmetic
+-------------------------------------
+Variables such as a and b give names to values. The user dictionary
+stores values under keys such as Name and Age. It contains strings,
+integers, and the Boolean value False.
+
+print(value) displays a value. print(label, value) displays both with
+a space between them. print() by itself prints a blank line.
+
+With a = 20 and b = 3, the arithmetic examples produce these results.
+
+    a + b   addition          23
+    a - b   subtraction       17
+    a * b   multiplication    60
+    a / b   division           6.666666666666667
+    a // b  floor division     6
+    a % b   remainder          2
+    a ** b  exponentiation     8000
+
+Input and grading
+-----------------
+input("Enter marks:") displays a prompt and reads what you type as a
+string. int(input1) converts a whole-number string to an integer.
+
+The if / elif / else chain tests the grades from highest to lowest and
+runs the first matching branch. The operator >= means greater than or
+equal to.
+
+    90 or higher    A
+    75 to 89        B
+    60 to 74        C
+    40 to 59        D
+    Below 40        Fail
+
+Strings
+-------
+Strings are immutable. String methods such as replace() return a new
+string. Assign the result to a variable to use it later.
+
+The examples use text = " Hello Python World ".
+
+    text.strip()                         Trim whitespace from both ends.
+    text.lower()                         Convert letters to lowercase.
+    text.upper()                         Convert letters to uppercase.
+    text.replace("Python", "Javascript") Swap Python for Javascript.
+    text.strip().split(" ")              Trim, then split into a list of words.
+    text[::-1]                           Reverse the characters with slicing.
+    len(text.strip())                    Count 18 characters after trimming.
+    "Python" in text                     Check for a substring. It returns True.
+    text.count("o")                      Count occurrences of o. It returns 3.
+
+Functions and loops
+-------------------
+def defines a function. return ends the function and sends a result
+back to its caller. The script's isPallindrome(text) uses a while loop
+to compare the first and last characters, then moves both indexes
+towards the center with start += 1 and end -= 1. It returns early when
+!= finds a mismatch.
+
+    pallindromeText = "madamd"
+    print(isPallindrome(pallindromeText))
+
+The sample starts with m and ends with d, so the script prints
+"Not a pallindrome". The current function reads the outer
+pallindromeText variable. Using the text parameter inside the function
+would let it check whichever string you pass in.
+
+range(1, 21) produces 1 through 20 because its stop value is excluded.
+A for loop visits each value. The test i % 2 == 0 identifies even
+numbers. append(i) adds each number to its list, and += adds it to the
+running total. The even sum is 110 and the odd sum is 100.
+
+print("Even numbers:", *even_numbers) uses * to pass each list item to
+print() separately. In the range(1, 5) example, continue skips the rest
+of the loop body when i is 3, so the script prints iterations 1, 2, and 4.
+
+Numbers, lists, and sets
+-----------------------
+The number list starts as [10, 30, 20, 50, 40, 20, 10].
+
+    max(numbers)          Find the largest value, 50.
+    min(numbers)          Find the smallest value, 10.
+    sum(numbers)          Add all entries to get 180.
+    len(numbers)          Count the 7 entries, including duplicates.
+    sum(numbers) / len(numbers)  Calculate the average, about 25.71.
+    numbers.count(20)     Count the entries equal to 20. There are 2.
+    numbers.sort()        Sort the list in place from smallest to largest.
+    numbers.sort(reverse=True)  Sort in place from largest to smallest.
+
+sort() changes the list and returns None. To see the sorted values,
+print numbers after calling numbers.sort().
+
+set(numbers) removes duplicates. list(set(numbers)) makes a list of
+the distinct values. After sorting that distinct list in descending
+order, distinct_numbers[1] gives the second value, 40. The conditional
+expression uses None when the distinct list has fewer than two items.
+Python indexes start at 0.
+
+The unique_numbers loop uses not in to test for values it has not seen
+and append() to collect them in the order the loop visits them. The
+script scans numbers after sorting it, so that order is ascending.
+
+List method practice
+--------------------
+The final example uses text = ["Hello", "Python", "World"].
+
+    text.copy()            Make a shallow copy, saved as text2.
+    text.append("Javascript")  Add one item to the end.
+    text.insert(1, "Java")  Add Java at index 1 and shift later items right.
+    text.remove("World")   Remove the first item equal to World.
+    text.pop(1)            Remove and return the item at index 1, Java.
+    text.index("Python")   Find the first index of Python, which is 1.
+    text.count("Hello")    Count occurrences of Hello. There is 1.
+    text.extend(["C++", "C#"])  Add both items to the end.
+    text.clear()           Remove all items, leaving an empty list.
+
+remove() raises ValueError for a missing item. The example checks
+"Javad" in text before calling remove(), so it prints a message instead.
